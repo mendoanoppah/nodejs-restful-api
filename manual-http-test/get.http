@@ -1,0 +1,4 @@
+GET http://localhost:3000/api/users/current
+Content-Type: application/json
+Accept: application/json
+Authorization: e8426aaf-8369-4ec3-a3fb-b4969967356b

@@ -1,0 +1,12 @@
+PUT http://localhost:3000/api/contacts/990/addresses/59
+Content-Type: application/json
+Accept: application/json
+Authorization: e8426aaf-8369-4ec3-a3fb-b4969967356b
+
+{
+    "street": "Jalan ke Rumah Makan",
+    "city": "Fremantle",
+    "province": "Western Australia",
+    "country": "Australia",
+    "postal_code": "33330000"
+}

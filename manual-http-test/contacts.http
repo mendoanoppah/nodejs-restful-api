@@ -1,0 +1,11 @@
+POST http://localhost:3000/api/contacts
+Content-Type: application/json
+Accept: application/json
+Authorization: e8426aaf-8369-4ec3-a3fb-b4969967356b
+
+{
+  "first_name": "keyla",
+  "last_name": "cantik",
+  "email": "keyla@pisang.com",
+  "phone": "00008888"
+}
